@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AppTimer</string>
+    <string name="widget_desc">Today\'s app time</string>
+</resources>
